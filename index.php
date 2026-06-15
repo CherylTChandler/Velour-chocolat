@@ -1167,6 +1167,11 @@
       .newsletter-inner { padding: 36px 24px; }
     }
   </style>
+
+  <!-- 100% privacy-first analytics -->
+<script async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+
+  
 </head>
 <body>
 
